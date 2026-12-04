@@ -1,17 +1,17 @@
 {
-    "version": "0.17.1",
+    "version": "0.17.2",
     "description": "Native desktop editor for AsciiDoc and Antora documentation, with its command-line tools, language server and MCP server.",
     "homepage": "https://github.com/bovinemagnet/AdocFoundry",
     "license": "Apache-2.0",
     "notes": "Update with 'scoop update adocfoundry'. The app's own Update… is for the MSI.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bovinemagnet/AdocFoundry/releases/download/v0.17.1/AdocFoundry-0.17.1-windows-x64.zip",
-            "hash": "789638dcfb6903e66cb694d5de4c13359e845302f38fd9f31aa6bafae7d16177"
+            "url": "https://github.com/bovinemagnet/AdocFoundry/releases/download/v0.17.2/AdocFoundry-0.17.2-windows-x64.zip",
+            "hash": "ef387f9b72d11bbfed098beb20cae6c728acf82ab99b190c7c1f54f5bc4dd49f"
         },
         "arm64": {
-            "url": "https://github.com/bovinemagnet/AdocFoundry/releases/download/v0.17.1/AdocFoundry-0.17.1-windows-arm64.zip",
-            "hash": "dc30f8ca1de2eb061e0eaeca6d59649f12e8848ce0a8ac90c154e0142e1d3afb"
+            "url": "https://github.com/bovinemagnet/AdocFoundry/releases/download/v0.17.2/AdocFoundry-0.17.2-windows-arm64.zip",
+            "hash": "accf2dff9460f5b7818c395d431f70e6c2f336a62cc0d2551b84788c66050f32"
         }
     },
     "bin": [
